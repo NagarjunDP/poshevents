@@ -19,6 +19,7 @@ import EventManagement from './pages/EventManagement';
 import Pricing from './pages/Pricing';
 import Contact from './pages/Contact';
 import Admin from './pages/Admin';
+import Enquiry from './pages/Enquiry';
 
 function App() {
   const [currentPath, setCurrentPath] = useState(window.location.pathname || '/');
@@ -107,6 +108,8 @@ function App() {
         return <Admin navigate={navigate} />;
       case '/contact':
         return <Contact navigate={navigate} />;
+      case '/enquiry':
+        return <Enquiry navigate={navigate} />;
       default:
         return <Home navigate={navigate} />;
     }
